@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+
+<body>
+    <section class="container py-3">
+        <button id="btnColor" class="btn btn-success">Cambiar color</button>
+        <button id="btnToggle" class="btn btn-info">Ocultar lista</button>
+    </section>
+
+    <section class="container py-3">
+        <ul id="miLista" class="list-group">
+            <li class="list-group-item">Estudiar HTML</li>
+            <li class="list-group-item">Estudiar CSS</li>
+            <li class="list-group-item">Estudiar JS</li>
+        </ul>
+    </section>
+
+    <section class="container">
+        <input type="text" id="nuevaTarea" class="form-control" placeholder="Escribe tu tarea..." />
+        <button id="agregarBtn" class="btn btn-warning my-1">Agregar</button>
+    </section>
+
+
+    <section class="container">
+        <button class="btn btn-primary" data-toggle="modal" data-target="#miModal">
+            Abrir Modal
+        </button>
+    </section>
+
+
+
+    <div class="modal fade" id="miModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">No olvides hacer tus Trabajos</h5>
+                    <button type="button" class="close" data-dismiss="modal">
+                        <span>&times;</span>
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    Agrega nuevas tareas para que no olvides lo que necesitas
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">
+                        Cerrar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+    <script src="assets/script.js"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
